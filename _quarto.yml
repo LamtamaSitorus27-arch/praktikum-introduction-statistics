@@ -8,8 +8,8 @@ project:
     - assets/epub-reader.js
 
 book:
-  title: "Quarto Template"
-  author: "Bakti Siregar, M.Sc."
+  title: "Praktikum Introduction to Statistics"
+  author: "Lamtama Sitorus"
   date: today
   description: "Deskripsi singkat tentang buku"
   cover-image: images/Cover.png

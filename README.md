@@ -148,8 +148,8 @@ git add .
 git commit -m "Initial Quarto book project"
 git branch -M main
 git remote add origin https://github.com/pakardata1/ebook-template-quarto.git
-git push -u origin main
-```
+git push -u origin main 
+``` 
 
 Ganti alamat remote dengan URL repositori Anda.
 
