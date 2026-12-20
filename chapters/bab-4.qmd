@@ -1,3 +1,5 @@
+# Uji F dan One Way ANOVA
+
 # Masalah Uji Berganda
 
 Jika kita membandingkan $k$ kelompok dengan uji t berpasang-pasangan, banyaknya uji adalah $\binom{k}{2}$, dan peluang setidaknya satu *false positive* (jika semua mean sebenarnya sama) mendekati $1-(1-\alpha)^{\binom{k}{2}}$.
